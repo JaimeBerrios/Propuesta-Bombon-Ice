@@ -75,21 +75,6 @@
         box-sizing: border-box;
       }
 
-      /* Estilos para la paleta de colores en cada card */
-.palette {
-  display: flex;
-  gap: 8px;
-  margin-top: 12px;
-}
-
-.swatch {
-  width: 22px;
-  height: 22px;
-  border-radius: 50%;
-  border: 1px solid rgba(36, 50, 58, 0.15);
-  box-shadow: inset 0 2px 4px rgba(255,255,255,0.3);
-}
-
       body {
         min-height: 100vh;
         margin: 0;
@@ -129,7 +114,7 @@
       }
 
       .logo-card {
-        min-height: 250px;
+        min-height: 330px;
         display: flex;
         flex-direction: column;
         justify-content: space-between;
@@ -157,7 +142,8 @@
       }
 
       .logo-card.is-dark .name,
-      .logo-card.is-dark .description {
+      .logo-card.is-dark .description,
+      .logo-card.is-dark .palette-copy {
         color: #ffffff;
       }
 
@@ -204,6 +190,18 @@
         margin: 4px 0 0;
         color: #5c6b72;
         font-size: 0.82rem;
+        line-height: 1.35;
+      }
+
+      .card-copy {
+        flex: 1 1 auto;
+      }
+
+      .palette-copy {
+        max-width: 96%;
+        margin: 8px 0 0;
+        color: #6b7880;
+        font-size: 0.78rem;
         line-height: 1.35;
       }
 
@@ -302,12 +300,23 @@
 
       @media (max-width: 575.98px) {
         .logo-card {
-          min-height: 220px;
+          min-height: 300px;
           padding: 16px;
         }
 
         .logo-stage {
           min-height: 122px;
+        }
+
+        .meta {
+          flex-direction: column;
+        }
+
+        .actions {
+          width: 100%;
+          flex-direction: row;
+          align-items: center;
+          justify-content: space-between;
         }
       }
     </style>
@@ -327,9 +336,9 @@
               <p class="logo aderoy">Bomb&oacute;n Ice</p>
             </div>
             <div class="meta">
-              <div>
+              <div class="card-copy">
                 <p class="name">Propuesta 01 - Aderoy</p>
-                <p class="description">Estilo experimental y llamativo.</p>
+                <p class="description">Una direcci&oacute;n moderna y atrevida para una marca con mucha presencia visual.</p>
                 <div class="palette">
                   <i class="fa-solid fa-palette palette-icon" aria-hidden="true"></i>
                   <div class="swatch" style="background-color: #FFB703;"></div>
@@ -337,6 +346,7 @@
                   <div class="swatch" style="background-color: #7B2CBF;"></div>
                   <div class="swatch" style="background-color: #3A1F0F;"></div>
                 </div>
+                <p class="palette-copy">Mango, naranja, morado y chocolate: energ&iacute;a, contraste y sabores intensos.</p>
               </div>
               <div class="actions">
                 <span class="tag">Display</span>
@@ -352,9 +362,9 @@
               <p class="logo cake">Bomb&oacute;n Ice</p>
             </div>
             <div class="meta">
-              <div>
+              <div class="card-copy">
                 <p class="name">Propuesta 02 - Cake Hony</p>
-                <p class="description">Dulce, suave y cercana.</p>
+                <p class="description">Comunica dulzura, suavidad y cercan&iacute;a; ideal para una marca familiar y antojable.</p>
                 <div class="palette">
                   <i class="fa-solid fa-palette palette-icon" aria-hidden="true"></i>
                   <div class="swatch" style="background-color: #FFD6E8;"></div>
@@ -362,6 +372,7 @@
                   <div class="swatch" style="background-color: #B8F2E6;"></div>
                   <div class="swatch" style="background-color: #6F3E26;"></div>
                 </div>
+                <p class="palette-copy">Pasteles con chocolate: sensaci&oacute;n cremosa, bonita y fresca.</p>
               </div>
               <div class="actions">
                 <span class="tag">Food</span>
@@ -377,9 +388,9 @@
               <p class="logo kora">Bomb&oacute;n Ice</p>
             </div>
             <div class="meta">
-              <div>
+              <div class="card-copy">
                 <p class="name">Propuesta 03 - Kora</p>
-                <p class="description">Simple, redonda y limpia.</p>
+                <p class="description">Una opci&oacute;n limpia, redonda y f&aacute;cil de leer para una marca clara y memorable.</p>
                 <div class="palette">
                   <i class="fa-solid fa-palette palette-icon" aria-hidden="true"></i>
                   <div class="swatch" style="background-color: #FFCAD4;"></div>
@@ -387,6 +398,7 @@
                   <div class="swatch" style="background-color: #CAFFBF;"></div>
                   <div class="swatch" style="background-color: #4E2A1E;"></div>
                 </div>
+                <p class="palette-copy">Gelatina, hielo, menta y chocolate: equilibrio entre frescura y dulzura.</p>
               </div>
               <div class="actions">
                 <span class="tag">Display</span>
@@ -402,9 +414,9 @@
               <p class="logo puddy">Bomb&oacute;n Ice</p>
             </div>
             <div class="meta">
-              <div>
+              <div class="card-copy">
                 <p class="name">Propuesta 04 - PuddyGum Regular</p>
-                <p class="description">Divertida y juvenil.</p>
+                <p class="description">Divertida, juvenil y flexible; transmite alegr&iacute;a de paleta y sabores tropicales.</p>
                 <div class="palette">
                   <i class="fa-solid fa-palette palette-icon" aria-hidden="true"></i>
                   <div class="swatch" style="background-color: #FFB300;"></div>
@@ -412,6 +424,7 @@
                   <div class="swatch" style="background-color: #8EDFD0;"></div>
                   <div class="swatch" style="background-color: #FFF7E8;"></div>
                 </div>
+                <p class="palette-copy">Mango, chamoy, menta y crema: una combinaci&oacute;n fresca y antojable.</p>
               </div>
               <div class="actions">
                 <span class="tag">Bubbly</span>
@@ -427,9 +440,9 @@
               <p class="logo puddy-buble">Bomb&oacute;n Ice</p>
             </div>
             <div class="meta">
-              <div>
+              <div class="card-copy">
                 <p class="name">Propuesta 05 - PuddyGum Buble</p>
-                <p class="description">M&aacute;s inflada y juguetona.</p>
+                <p class="description">M&aacute;s inflada y juguetona; se siente dulce, amigable y muy expresiva.</p>
                 <div class="palette">
                   <i class="fa-solid fa-palette palette-icon" aria-hidden="true"></i>
                   <div class="swatch" style="background-color: #FF4D6D;"></div>
@@ -437,6 +450,7 @@
                   <div class="swatch" style="background-color: #A7F3D0;"></div>
                   <div class="swatch" style="background-color: #5C2E1A;"></div>
                 </div>
+                <p class="palette-copy">Fresa, mango, gelatina verde y chocolate: vibrante, dulce y llamativa.</p>
               </div>
               <div class="actions">
                 <span class="tag">Bubbly</span>
@@ -452,9 +466,9 @@
               <p class="logo puddy-3d">Bomb&oacute;n Ice</p>
             </div>
             <div class="meta">
-              <div>
+              <div class="card-copy">
                 <p class="name">Propuesta 06 - PuddyGum 3D</p>
-                <p class="description">Con volumen y mayor impacto visual.</p>
+                <p class="description">Con volumen y alto impacto; pensada para destacar en empaques, stickers y r&oacute;tulos.</p>
                 <div class="palette">
                   <i class="fa-solid fa-palette palette-icon" aria-hidden="true"></i>
                   <div class="swatch" style="background-color: #FF006E;"></div>
@@ -462,6 +476,7 @@
                   <div class="swatch" style="background-color: #8338EC;"></div>
                   <div class="swatch" style="background-color: #2D160D;"></div>
                 </div>
+                <p class="palette-copy">Fucsia, naranja, morado y cacao: una marca intensa y memorable.</p>
               </div>
               <div class="actions">
                 <span class="tag">3D</span>
@@ -477,9 +492,9 @@
               <p class="logo carnival">Bomb&oacute;n Ice</p>
             </div>
             <div class="meta">
-              <div>
+              <div class="card-copy">
                 <p class="name">Propuesta 07 - Tropical Carnival</p>
-                <p class="description">Script tropical con movimiento.</p>
+                <p class="description">Script tropical con movimiento; comunica sabor fresco, alegr&iacute;a y cercan&iacute;a artesanal.</p>
                 <div class="palette">
                   <i class="fa-solid fa-palette palette-icon" aria-hidden="true"></i>
                   <div class="swatch" style="background-color: #FF9F1C;"></div>
@@ -487,6 +502,7 @@
                   <div class="swatch" style="background-color: #E71D36;"></div>
                   <div class="swatch" style="background-color: #7A4A24;"></div>
                 </div>
+                <p class="palette-copy">Naranja, turquesa, rojo frutal y chocolate: tropical, fresco y sabroso.</p>
               </div>
               <div class="actions">
                 <span class="tag">Script</span>
@@ -502,9 +518,9 @@
               <p class="logo carnival-alt">Bomb&oacute;n Ice</p>
             </div>
             <div class="meta">
-              <div>
+              <div class="card-copy">
                 <p class="name">Propuesta 08 - Tropical Carnival Alt</p>
-                <p class="description">Alternativa m&aacute;s expresiva.</p>
+                <p class="description">Una alternativa m&aacute;s expresiva y decorativa, con una personalidad alegre y juvenil.</p>
                 <div class="palette">
                   <i class="fa-solid fa-palette palette-icon" aria-hidden="true"></i>
                   <div class="swatch" style="background-color: #F72585;"></div>
@@ -512,6 +528,7 @@
                   <div class="swatch" style="background-color: #06D6A0;"></div>
                   <div class="swatch" style="background-color: #6B3A1E;"></div>
                 </div>
+                <p class="palette-copy">Rosado, amarillo, verde tropical y cacao: colorida, dulce y optimista.</p>
               </div>
               <div class="actions">
                 <span class="tag">Script</span>
@@ -527,9 +544,9 @@
               <p class="logo vacatina">Bomb&oacute;n Ice</p>
             </div>
             <div class="meta">
-              <div>
+              <div class="card-copy">
                 <p class="name">Propuesta 09 - Tropical Vacatina</p>
-                <p class="description">Script grueso y alegre.</p>
+                <p class="description">Script grueso y alegre, con car&aacute;cter suficiente para verse bien en piezas grandes.</p>
                 <div class="palette">
                   <i class="fa-solid fa-palette palette-icon" aria-hidden="true"></i>
                   <div class="swatch" style="background-color: #FF7A00;"></div>
@@ -537,6 +554,7 @@
                   <div class="swatch" style="background-color: #BDE0FE;"></div>
                   <div class="swatch" style="background-color: #8B4513;"></div>
                 </div>
+                <p class="palette-copy">Naranja, chamoy, hielo y chocolate: antojo, frescura y contraste.</p>
               </div>
               <div class="actions">
                 <span class="tag">Script</span>
@@ -552,9 +570,9 @@
               <p class="logo vanila">Bomb&oacute;n Ice</p>
             </div>
             <div class="meta">
-              <div>
+              <div class="card-copy">
                 <p class="name">Propuesta 10 - Vanila Moont</p>
-                <p class="description">Especialmente alineada a helados.</p>
+                <p class="description">Muy alineada al mundo de helados; transmite cremosidad, ternura y frescura.</p>
                 <div class="palette">
                   <i class="fa-solid fa-palette palette-icon" aria-hidden="true"></i>
                   <div class="swatch" style="background-color: #FDE68A;"></div>
@@ -562,6 +580,7 @@
                   <div class="swatch" style="background-color: #A7F3D0;"></div>
                   <div class="swatch" style="background-color: #4B2E2A;"></div>
                 </div>
+                <p class="palette-copy">Vainilla, fresa, menta y chocolate: una paleta cl&aacute;sica de helader&iacute;a.</p>
               </div>
               <div class="actions">
                 <span class="tag">Ice cream</span>
@@ -577,9 +596,9 @@
               <p class="logo welly">Bomb&oacute;n Ice</p>
             </div>
             <div class="meta">
-              <div>
+              <div class="card-copy">
                 <p class="name">Propuesta 11 - Welly</p>
-                <p class="description">Amigable, comercial y legible.</p>
+                <p class="description">Amigable, comercial y legible; una opci&oacute;n clara para men&uacute;s, redes y r&oacute;tulos.</p>
                 <div class="palette">
                   <i class="fa-solid fa-palette palette-icon" aria-hidden="true"></i>
                   <div class="swatch" style="background-color: #FFCF56;"></div>
@@ -587,6 +606,7 @@
                   <div class="swatch" style="background-color: #4ECDC4;"></div>
                   <div class="swatch" style="background-color: #5A2D0C;"></div>
                 </div>
+                <p class="palette-copy">Amarillo dulce, rojo frutal, turquesa y chocolate: variedad, frescura y confianza.</p>
               </div>
               <div class="actions">
                 <span class="tag">Food</span>
