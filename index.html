@@ -1,0 +1,655 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bomb&oacute;n Ice - Propuestas de logo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+    <style>
+      @font-face {
+        font-family: "Aderoy";
+        src: url("aderoy-experimental-bio-tech-font-2026-04-07-06-06-31-utc/Aderoy - Experimental Bio Tech Font/OpenType-PS/Aderoy.otf") format("opentype");
+      }
+
+      @font-face {
+        font-family: "Cake Hony";
+        src: url("cake-hony-food-font-2026-05-15-17-54-00-utc/Cake Hony.woff") format("woff");
+      }
+
+      @font-face {
+        font-family: "Kora";
+        src: url("kora-2026-04-07-06-20-08-utc/Kora.otf") format("opentype");
+      }
+
+      @font-face {
+        font-family: "PuddyGum Regular";
+        src: url("puddy-gum-a-playful-bubbly-typeface-2026-04-07-06-08-02-utc/Web-TT/PuddyGum-Regular.woff2") format("woff2");
+      }
+
+      @font-face {
+        font-family: "PuddyGum Buble";
+        src: url("puddy-gum-a-playful-bubbly-typeface-2026-04-07-06-08-02-utc/Web-TT/PuddyGum-Buble.woff2") format("woff2");
+      }
+
+      @font-face {
+        font-family: "PuddyGum 3D";
+        src: url("puddy-gum-a-playful-bubbly-typeface-2026-04-07-06-08-02-utc/Web-TT/PuddyGum-3DExtrude.woff2") format("woff2");
+      }
+
+      @font-face {
+        font-family: "Tropical Carnival";
+        src: url("tropical-carnival-a-sunny-brush-script-font-2026-04-07-06-10-13-utc/Tropical Carnival/Fonts/WOFF/TropicalCarnivalRegular.woff") format("woff");
+      }
+
+      @font-face {
+        font-family: "Tropical Carnival Alt";
+        src: url("tropical-carnival-a-sunny-brush-script-font-2026-04-07-06-10-13-utc/Tropical Carnival/Fonts/WOFF/TropicalCarnivalAlternative.woff") format("woff");
+      }
+
+      @font-face {
+        font-family: "Tropical Vacatina";
+        src: url("tropical-vacatina-bold-script-font-2026-04-07-05-54-32-utc/TropicalVacatina.woff") format("woff");
+      }
+
+      @font-face {
+        font-family: "Vanila Moont";
+        src: url("vanila-moont-ice-cream-display-font-2026-04-07-06-21-15-utc/VanilaMoont/Web-TT/Vanila Moont.woff2") format("woff2");
+      }
+
+      @font-face {
+        font-family: "Welly";
+        src: url("welly-food-font-2026-04-07-06-20-45-utc/Welly/Welly.woff2") format("woff2");
+      }
+
+      :root {
+        --mint: #8edfd0;
+        --pink: #ff8eb3;
+        --cream: #fff7e8;
+        --ink: #24323a;
+        --card: rgba(255, 255, 255, 0.9);
+        --line: rgba(36, 50, 58, 0.14);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      /* Estilos para la paleta de colores en cada card */
+.palette {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.swatch {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 1px solid rgba(36, 50, 58, 0.15);
+  box-shadow: inset 0 2px 4px rgba(255,255,255,0.3);
+}
+
+      body {
+        min-height: 100vh;
+        margin: 0;
+        color: var(--ink);
+        font-family: Arial, Helvetica, sans-serif;
+        background: #ffffff;
+      }
+
+      h1 {
+        margin: 0;
+        max-width: 780px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: clamp(2rem, 4vw, 3.75rem);
+        font-weight: 800;
+        line-height: 1.02;
+        letter-spacing: 0;
+      }
+
+      .subtitle {
+        max-width: 720px;
+        margin: 14px 0 0;
+        color: #5c6b72;
+        font-size: clamp(1rem, 1.4vw, 1.12rem);
+        line-height: 1.5;
+      }
+
+      .eyebrow {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin: 0 0 10px;
+        color: #e83f7a;
+        font-size: 0.78rem;
+        font-weight: 800;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      .logo-card {
+        min-height: 250px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        overflow: hidden;
+        padding: 20px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--card);
+        box-shadow: 0 18px 40px rgba(51, 74, 88, 0.12);
+      }
+
+      .logo-card.is-dark {
+        color: #ffffff;
+        border-color: #1f1f1f;
+        background: #050505;
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.24);
+      }
+
+      .logo-card.is-dark .logo-stage {
+        background: #000000;
+      }
+
+      .logo-card.is-dark .logo {
+        color: #ffffff;
+      }
+
+      .logo-card.is-dark .name,
+      .logo-card.is-dark .description {
+        color: #ffffff;
+      }
+
+      .logo-card.is-dark .meta {
+        border-top-color: rgba(255, 255, 255, 0.18);
+      }
+
+      .logo-stage {
+        min-height: 150px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 16px;
+        border-radius: 8px;
+        background: #ffffff;
+      }
+
+      .logo {
+        margin: 0;
+        color: #16272e;
+        font-size: clamp(2.1rem, 6vw, 4.2rem);
+        line-height: 0.9;
+        text-align: center;
+        overflow-wrap: anywhere;
+      }
+
+      .meta {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 12px;
+        padding-top: 16px;
+        border-top: 1px solid var(--line);
+      }
+
+      .name {
+        margin: 0;
+        font-size: 0.88rem;
+        font-weight: 700;
+        letter-spacing: 0;
+      }
+
+      .description {
+        margin: 4px 0 0;
+        color: #5c6b72;
+        font-size: 0.82rem;
+        line-height: 1.35;
+      }
+
+      .palette {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-top: 10px;
+      }
+
+      .palette-icon {
+        color: #e83f7a;
+        font-size: 0.82rem;
+      }
+
+      .swatch {
+        width: 26px;
+        height: 26px;
+        padding: 0;
+        border: 2px solid rgba(255, 255, 255, 0.86);
+        border-radius: 50%;
+        cursor: pointer;
+        box-shadow: 0 3px 10px rgba(36, 50, 58, 0.18);
+      }
+
+      .swatch:focus-visible {
+        outline: 3px solid rgba(36, 50, 58, 0.35);
+        outline-offset: 3px;
+      }
+
+      .swatch.is-active {
+        border-color: #16272e;
+        transform: translateY(-1px);
+      }
+
+      .tag {
+        flex: 0 0 auto;
+        padding: 6px 10px;
+        border-radius: 999px;
+        color: #7b2842;
+        font-size: 0.75rem;
+        font-weight: 700;
+        background: #ffe1ec;
+      }
+
+      .actions {
+        display: flex;
+        flex: 0 0 auto;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 8px;
+      }
+
+      .theme-toggle {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 6px 10px;
+        border: 1px solid rgba(36, 50, 58, 0.22);
+        border-radius: 999px;
+        color: #24323a;
+        font-size: 0.75rem;
+        font-weight: 700;
+        background: #ffffff;
+        cursor: pointer;
+      }
+
+      .logo-card.is-dark .theme-toggle {
+        border-color: rgba(255, 255, 255, 0.28);
+        color: #ffffff;
+        background: #1d1d1d;
+      }
+
+      .credit {
+        margin: 34px 0 0;
+        color: #6b7880;
+        font-size: 0.88rem;
+        text-align: center;
+      }
+
+      .credit i {
+        color: #e83f7a;
+      }
+
+      .aderoy { font-family: "Aderoy", Arial, sans-serif; }
+      .cake { font-family: "Cake Hony", Arial, sans-serif; }
+      .kora { font-family: "Kora", Arial, sans-serif; }
+      .puddy { font-family: "PuddyGum Regular", Arial, sans-serif; }
+      .puddy-buble { font-family: "PuddyGum Buble", Arial, sans-serif; }
+      .puddy-3d { font-family: "PuddyGum 3D", Arial, sans-serif; }
+      .carnival { font-family: "Tropical Carnival", Arial, sans-serif; }
+      .carnival-alt { font-family: "Tropical Carnival Alt", Arial, sans-serif; }
+      .vacatina { font-family: "Tropical Vacatina", Arial, sans-serif; }
+      .vanila { font-family: "Vanila Moont", Arial, sans-serif; }
+      .welly { font-family: "Welly", Arial, sans-serif; }
+
+      @media (max-width: 575.98px) {
+        .logo-card {
+          min-height: 220px;
+          padding: 16px;
+        }
+
+        .logo-stage {
+          min-height: 122px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="container py-4 py-md-5">
+      <header class="mb-4 mb-md-5">
+        <p class="eyebrow"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i> Exploraci&oacute;n visual de marca</p>
+        <h1>Propuestas de logo para Bomb&oacute;n Ice</h1>
+        <p class="subtitle">Compara cada direcci&oacute;n tipogr&aacute;fica, prueba combinaciones de color y alterna el fondo para evaluar lectura, personalidad e impacto visual.</p>
+      </header>
+
+      <section class="row g-3 g-md-4" aria-label="Propuestas de logo Bomb&oacute;n Ice">
+        <div class="col-12 col-sm-6 col-lg-4">
+          <article class="logo-card h-100">
+            <div class="logo-stage">
+              <p class="logo aderoy">Bomb&oacute;n Ice</p>
+            </div>
+            <div class="meta">
+              <div>
+                <p class="name">Propuesta 01 - Aderoy</p>
+                <p class="description">Estilo experimental y llamativo.</p>
+                <div class="palette">
+                  <i class="fa-solid fa-palette palette-icon" aria-hidden="true"></i>
+                  <div class="swatch" style="background-color: #FFB703;"></div>
+                  <div class="swatch" style="background-color: #FB5607;"></div>
+                  <div class="swatch" style="background-color: #7B2CBF;"></div>
+                  <div class="swatch" style="background-color: #3A1F0F;"></div>
+                </div>
+              </div>
+              <div class="actions">
+                <span class="tag">Display</span>
+                <button class="theme-toggle" type="button"><i class="fa-solid fa-moon" aria-hidden="true"></i><span>Fondo negro</span></button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4">
+          <article class="logo-card h-100">
+            <div class="logo-stage">
+              <p class="logo cake">Bomb&oacute;n Ice</p>
+            </div>
+            <div class="meta">
+              <div>
+                <p class="name">Propuesta 02 - Cake Hony</p>
+                <p class="description">Dulce, suave y cercana.</p>
+                <div class="palette">
+                  <i class="fa-solid fa-palette palette-icon" aria-hidden="true"></i>
+                  <div class="swatch" style="background-color: #FFD6E8;"></div>
+                  <div class="swatch" style="background-color: #FFF1A8;"></div>
+                  <div class="swatch" style="background-color: #B8F2E6;"></div>
+                  <div class="swatch" style="background-color: #6F3E26;"></div>
+                </div>
+              </div>
+              <div class="actions">
+                <span class="tag">Food</span>
+                <button class="theme-toggle" type="button"><i class="fa-solid fa-moon" aria-hidden="true"></i><span>Fondo negro</span></button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4">
+          <article class="logo-card h-100">
+            <div class="logo-stage">
+              <p class="logo kora">Bomb&oacute;n Ice</p>
+            </div>
+            <div class="meta">
+              <div>
+                <p class="name">Propuesta 03 - Kora</p>
+                <p class="description">Simple, redonda y limpia.</p>
+                <div class="palette">
+                  <i class="fa-solid fa-palette palette-icon" aria-hidden="true"></i>
+                  <div class="swatch" style="background-color: #FFCAD4;"></div>
+                  <div class="swatch" style="background-color: #9BF6FF;"></div>
+                  <div class="swatch" style="background-color: #CAFFBF;"></div>
+                  <div class="swatch" style="background-color: #4E2A1E;"></div>
+                </div>
+              </div>
+              <div class="actions">
+                <span class="tag">Display</span>
+                <button class="theme-toggle" type="button"><i class="fa-solid fa-moon" aria-hidden="true"></i><span>Fondo negro</span></button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4">
+          <article class="logo-card h-100">
+            <div class="logo-stage">
+              <p class="logo puddy">Bomb&oacute;n Ice</p>
+            </div>
+            <div class="meta">
+              <div>
+                <p class="name">Propuesta 04 - PuddyGum Regular</p>
+                <p class="description">Divertida y juvenil.</p>
+                <div class="palette">
+                  <i class="fa-solid fa-palette palette-icon" aria-hidden="true"></i>
+                  <div class="swatch" style="background-color: #FFB300;"></div>
+                  <div class="swatch" style="background-color: #E53935;"></div>
+                  <div class="swatch" style="background-color: #8EDFD0;"></div>
+                  <div class="swatch" style="background-color: #FFF7E8;"></div>
+                </div>
+              </div>
+              <div class="actions">
+                <span class="tag">Bubbly</span>
+                <button class="theme-toggle" type="button"><i class="fa-solid fa-moon" aria-hidden="true"></i><span>Fondo negro</span></button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4">
+          <article class="logo-card h-100">
+            <div class="logo-stage">
+              <p class="logo puddy-buble">Bomb&oacute;n Ice</p>
+            </div>
+            <div class="meta">
+              <div>
+                <p class="name">Propuesta 05 - PuddyGum Buble</p>
+                <p class="description">M&aacute;s inflada y juguetona.</p>
+                <div class="palette">
+                  <i class="fa-solid fa-palette palette-icon" aria-hidden="true"></i>
+                  <div class="swatch" style="background-color: #FF4D6D;"></div>
+                  <div class="swatch" style="background-color: #FFBE0B;"></div>
+                  <div class="swatch" style="background-color: #A7F3D0;"></div>
+                  <div class="swatch" style="background-color: #5C2E1A;"></div>
+                </div>
+              </div>
+              <div class="actions">
+                <span class="tag">Bubbly</span>
+                <button class="theme-toggle" type="button"><i class="fa-solid fa-moon" aria-hidden="true"></i><span>Fondo negro</span></button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4">
+          <article class="logo-card h-100">
+            <div class="logo-stage">
+              <p class="logo puddy-3d">Bomb&oacute;n Ice</p>
+            </div>
+            <div class="meta">
+              <div>
+                <p class="name">Propuesta 06 - PuddyGum 3D</p>
+                <p class="description">Con volumen y mayor impacto visual.</p>
+                <div class="palette">
+                  <i class="fa-solid fa-palette palette-icon" aria-hidden="true"></i>
+                  <div class="swatch" style="background-color: #FF006E;"></div>
+                  <div class="swatch" style="background-color: #F77F00;"></div>
+                  <div class="swatch" style="background-color: #8338EC;"></div>
+                  <div class="swatch" style="background-color: #2D160D;"></div>
+                </div>
+              </div>
+              <div class="actions">
+                <span class="tag">3D</span>
+                <button class="theme-toggle" type="button"><i class="fa-solid fa-moon" aria-hidden="true"></i><span>Fondo negro</span></button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4">
+          <article class="logo-card h-100">
+            <div class="logo-stage">
+              <p class="logo carnival">Bomb&oacute;n Ice</p>
+            </div>
+            <div class="meta">
+              <div>
+                <p class="name">Propuesta 07 - Tropical Carnival</p>
+                <p class="description">Script tropical con movimiento.</p>
+                <div class="palette">
+                  <i class="fa-solid fa-palette palette-icon" aria-hidden="true"></i>
+                  <div class="swatch" style="background-color: #FF9F1C;"></div>
+                  <div class="swatch" style="background-color: #2EC4B6;"></div>
+                  <div class="swatch" style="background-color: #E71D36;"></div>
+                  <div class="swatch" style="background-color: #7A4A24;"></div>
+                </div>
+              </div>
+              <div class="actions">
+                <span class="tag">Script</span>
+                <button class="theme-toggle" type="button"><i class="fa-solid fa-moon" aria-hidden="true"></i><span>Fondo negro</span></button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4">
+          <article class="logo-card h-100">
+            <div class="logo-stage">
+              <p class="logo carnival-alt">Bomb&oacute;n Ice</p>
+            </div>
+            <div class="meta">
+              <div>
+                <p class="name">Propuesta 08 - Tropical Carnival Alt</p>
+                <p class="description">Alternativa m&aacute;s expresiva.</p>
+                <div class="palette">
+                  <i class="fa-solid fa-palette palette-icon" aria-hidden="true"></i>
+                  <div class="swatch" style="background-color: #F72585;"></div>
+                  <div class="swatch" style="background-color: #FFD166;"></div>
+                  <div class="swatch" style="background-color: #06D6A0;"></div>
+                  <div class="swatch" style="background-color: #6B3A1E;"></div>
+                </div>
+              </div>
+              <div class="actions">
+                <span class="tag">Script</span>
+                <button class="theme-toggle" type="button"><i class="fa-solid fa-moon" aria-hidden="true"></i><span>Fondo negro</span></button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4">
+          <article class="logo-card h-100">
+            <div class="logo-stage">
+              <p class="logo vacatina">Bomb&oacute;n Ice</p>
+            </div>
+            <div class="meta">
+              <div>
+                <p class="name">Propuesta 09 - Tropical Vacatina</p>
+                <p class="description">Script grueso y alegre.</p>
+                <div class="palette">
+                  <i class="fa-solid fa-palette palette-icon" aria-hidden="true"></i>
+                  <div class="swatch" style="background-color: #FF7A00;"></div>
+                  <div class="swatch" style="background-color: #D90429;"></div>
+                  <div class="swatch" style="background-color: #BDE0FE;"></div>
+                  <div class="swatch" style="background-color: #8B4513;"></div>
+                </div>
+              </div>
+              <div class="actions">
+                <span class="tag">Script</span>
+                <button class="theme-toggle" type="button"><i class="fa-solid fa-moon" aria-hidden="true"></i><span>Fondo negro</span></button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4">
+          <article class="logo-card h-100">
+            <div class="logo-stage">
+              <p class="logo vanila">Bomb&oacute;n Ice</p>
+            </div>
+            <div class="meta">
+              <div>
+                <p class="name">Propuesta 10 - Vanila Moont</p>
+                <p class="description">Especialmente alineada a helados.</p>
+                <div class="palette">
+                  <i class="fa-solid fa-palette palette-icon" aria-hidden="true"></i>
+                  <div class="swatch" style="background-color: #FDE68A;"></div>
+                  <div class="swatch" style="background-color: #F9A8D4;"></div>
+                  <div class="swatch" style="background-color: #A7F3D0;"></div>
+                  <div class="swatch" style="background-color: #4B2E2A;"></div>
+                </div>
+              </div>
+              <div class="actions">
+                <span class="tag">Ice cream</span>
+                <button class="theme-toggle" type="button"><i class="fa-solid fa-moon" aria-hidden="true"></i><span>Fondo negro</span></button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-4">
+          <article class="logo-card h-100">
+            <div class="logo-stage">
+              <p class="logo welly">Bomb&oacute;n Ice</p>
+            </div>
+            <div class="meta">
+              <div>
+                <p class="name">Propuesta 11 - Welly</p>
+                <p class="description">Amigable, comercial y legible.</p>
+                <div class="palette">
+                  <i class="fa-solid fa-palette palette-icon" aria-hidden="true"></i>
+                  <div class="swatch" style="background-color: #FFCF56;"></div>
+                  <div class="swatch" style="background-color: #FF6B6B;"></div>
+                  <div class="swatch" style="background-color: #4ECDC4;"></div>
+                  <div class="swatch" style="background-color: #5A2D0C;"></div>
+                </div>
+              </div>
+              <div class="actions">
+                <span class="tag">Food</span>
+                <button class="theme-toggle" type="button"><i class="fa-solid fa-moon" aria-hidden="true"></i><span>Fondo negro</span></button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <footer class="credit">
+        <i class="fa-solid fa-ice-cream" aria-hidden="true"></i>
+        Hecho por Jaime Berrios
+      </footer>
+    </main>
+
+    <script>
+      document.querySelectorAll(".swatch").forEach((swatch) => {
+        swatch.setAttribute("role", "button");
+        swatch.setAttribute("tabindex", "0");
+        swatch.setAttribute("aria-label", "Aplicar color al logo");
+
+        const applyColor = () => {
+          const card = swatch.closest(".logo-card");
+          const logo = card.querySelector(".logo");
+
+          card.querySelectorAll(".swatch").forEach((item) => {
+            item.classList.remove("is-active");
+          });
+
+          logo.style.color = swatch.style.backgroundColor;
+          swatch.classList.add("is-active");
+        };
+
+        swatch.addEventListener("click", applyColor);
+        swatch.addEventListener("keydown", (event) => {
+          if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            applyColor();
+          }
+        });
+      });
+
+      document.querySelectorAll(".theme-toggle").forEach((button) => {
+        button.addEventListener("click", () => {
+          const card = button.closest(".logo-card");
+          const logo = card.querySelector(".logo");
+          const hasSelectedColor = card.querySelector(".swatch.is-active");
+          const icon = button.querySelector("i");
+          const label = button.querySelector("span");
+          const isDark = card.classList.toggle("is-dark");
+
+          label.textContent = isDark ? "Fondo blanco" : "Fondo negro";
+          icon.classList.toggle("fa-moon", !isDark);
+          icon.classList.toggle("fa-sun", isDark);
+
+          if (!hasSelectedColor) {
+            logo.style.color = isDark ? "#ffffff" : "";
+          }
+        });
+      });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
+
